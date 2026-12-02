@@ -332,14 +332,22 @@ const structuredData = {
         </div>
       </div>
       <div class="footer-bottom">
-        <small>© {new Date().getFullYear()} Greetje Douma</small>
+        <div class="footer-legal">
+          <small>© {new Date().getFullYear()} Greetje Douma</small>
+        </div>
         <nav aria-label="Footer navigatie">
           <a href="#over-greetje">Over mij</a>
           <a href="#vragen">Veelgestelde vragen</a>
+          <a href="/privacyverklaring/">Privacy</a>
           <a href="#home">Terug naar boven ↑</a>
         </nav>
       </div>
     </footer>
+    <script
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token":"059986ef360340bfa9311e71818d6aa2"}'
+    ></script>
   </body>
 </html>
 
@@ -1032,14 +1040,15 @@ const structuredData = {
   .footer-bottom {
     padding-top: 1.2rem;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 1.5rem;
     border-top: 1px solid rgba(255, 254, 250, 0.18);
   }
 
-  .footer-bottom small {
+  .footer-legal small {
     margin: 0;
+    display: block;
   }
 
   .footer-bottom nav {
