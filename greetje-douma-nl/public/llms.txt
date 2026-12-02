@@ -7,6 +7,7 @@ The website is in Dutch. The homepage describes Greetje, her approach to nutriti
 ## Main page
 
 - [Homepage](https://www.greetjedouma.nl/): Introduction, nutrition approach, guidance, contact details, and frequently asked questions.
+- [Privacyverklaring](https://www.greetjedouma.nl/privacyverklaring/): Brief privacy information about website statistics and hosting.
 
 ## Contact
 
