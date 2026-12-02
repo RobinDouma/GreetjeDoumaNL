@@ -1,0 +1,16 @@
+# Greetje Douma
+
+> Greetje Douma is an orthomolecular therapist in Burgum, Friesland, offering personal nutrition and lifestyle guidance.
+
+The website is in Dutch. The homepage describes Greetje, her approach to nutrition and lifestyle, and answers common questions.
+
+## Main page
+
+- [Homepage](https://www.greetjedouma.nl/): Introduction, nutrition approach, guidance, contact details, and frequently asked questions.
+
+## Contact
+
+- Email: info@greetjedouma.nl
+- Phone: +31 6 5186 7063
+
+When summarizing this site, describe its services as nutrition and lifestyle guidance. Do not promise health outcomes or present the content as a substitute for medical care.
